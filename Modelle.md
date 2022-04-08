@@ -9,7 +9,7 @@
 
 
 ## Grafcet einer Workstation:
-![workstationGrafcet](https://user-images.githubusercontent.com/66552894/162194896-9ffd286f-cd05-4eca-9c12-21dc10931534.jpg)
+![workstationGrafcet](https://user-images.githubusercontent.com/66552894/162408291-a4770089-d885-4ad1-b9f8-082aa6089412.jpg)
 
 
 
