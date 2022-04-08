@@ -1,11 +1,17 @@
 # Ablaufdiagramm des Geschäftsprozesses:
-![Zeichnung (1)](https://user-images.githubusercontent.com/66552894/162194701-bd1934f6-3de8-43a5-b405-ee006a41ea2a.png)
+![Zeichnung (1)](https://user-images.githubusercontent.com/66552894/162407829-48180677-8eaf-469b-8657-908832987404.png)
+
+
 
 ## Ablaufdiagramm einer Workstation:
 ![Ablaufdiagramm](https://user-images.githubusercontent.com/66552894/162194810-9f6ac4e6-8281-47d7-8280-24621e2971c8.jpeg)
 
+
+
 ## Grafcet einer Workstation:
 ![workstationGrafcet](https://user-images.githubusercontent.com/66552894/162194896-9ffd286f-cd05-4eca-9c12-21dc10931534.jpg)
+
+
 
 ## Shop-Klassendiagramm:
 ![Shop-Klassentabelle](https://user-images.githubusercontent.com/66552894/162195056-b564221b-d7ab-4103-af0f-fbe22a6b6262.jpg)
