@@ -1,28 +1,32 @@
 Startdokumentation!
 
-Pi-Zugänge:
-#1:
-#2:
-#3:
-#4:
-#5:
-#6:
-#7:
+## Pi-Zugänge:
+# pi@shop
+IP: 169.254.237.185
+ID: pi
+PW: raspberry
 
-Pi-BS-Versionen:
-#1:
-#2:
-#3:
-#4:
-#5:
-#6:
-#7:
+# pi@pickone
+IP: 169.254.131.108
+ID: pi
+PW: raspberry
 
-Pi-Aufgaben-Zuordnung:
-#1:
-#2:
-#3:
-#4:
-#5:
-#6:
-#7:
+# pi@i40Mail
+IP: 169.254.85.247
+ID: pi
+PW: raspberry
+
+# pi@Fertigung
+IP: 169.254.188.45
+ID: pi
+PW: raspberry
+
+# pi@raspberrypi
+IP: 169.254.237.185
+ID: FRANK
+PW: ----------?!MISSING!?-------------
+
+# pi@celospi
+IP: 169.254.58.117
+ID: pi
+PW: raspberry
