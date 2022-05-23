@@ -1,4 +1,3 @@
 CMD: <br>
--> python3 <br>
--> pip install pillow <br>
+-> sudo apt-get install python3-pil python3-pil.imagetk
 -> python3 + " " + $PFAD + workflowPagesDisplay.py <br>
